@@ -7,3 +7,4 @@ TODO:
   - cmd + r (refresh)
   - ctrl + up (expose)
   - ctrl + c (cancel)
+  - cmd + m (minimize)
